@@ -15,7 +15,8 @@ def is_even(num:int): # 타입 힌트: 형식 검사이며, 함수 호출하는 
 if __name__ == "__main__":
     origin_list = list(range(100)) # [0~99]
     # 3으로 나눴을 때 나머지가 0인(3의 배수인 숫자) 요소를 가져와보자.
-    list_3 = list(  filter(lambda e: e % 3 == 0, origin_list)  )
+    is_3 = lambda e: e % 3 == 0
+    list_3 = list(  filter(is_3, origin_list)  )
     print(list_3)
     
     # 위에서 정의한 is_even 함수를 filter 함수에 전달하여 짝수를 걸러내보자.

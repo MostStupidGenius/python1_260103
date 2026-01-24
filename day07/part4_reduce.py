@@ -7,7 +7,6 @@
 # 이 함수는 기본내장 함수가 아니기 때문에 임포트를 해와야 한다.
 from functools import reduce
 
-
 if __name__ == "__main__":
     # reduce(함수, 시퀀스)
     # 이때 함수는 두 개의 매개변수를 전달받아야 하며,
